@@ -1,0 +1,294 @@
+{
+  "name": "BizGrow Navy Bordered",
+  "dataColors": [
+    "#1D4ED8",
+    "#A9C1EE",
+    "#C2410C",
+    "#0B2545",
+    "#5B86DD",
+    "#64748B",
+    "#F2A66B",
+    "#7FA2E6"
+  ],
+  "foreground": "#1E293B",
+  "foregroundNeutralSecondary": "#556070",
+  "background": "#FFFFFF",
+  "tableAccent": "#1D4ED8",
+  "good": "#1D4ED8",
+  "neutral": "#A9C1EE",
+  "bad": "#C2410C",
+  "maximum": "#1D4ED8",
+  "center": "#7FA2E6",
+  "minimum": "#EEF3FD",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Trebuchet MS",
+      "fontSize": 24,
+      "color": "#0B2545"
+    },
+    "title": {
+      "fontFace": "Trebuchet MS",
+      "fontSize": 12,
+      "color": "#1E293B"
+    },
+    "header": {
+      "fontFace": "Trebuchet MS",
+      "fontSize": 12,
+      "color": "#1E293B"
+    },
+    "label": {
+      "fontFace": "Trebuchet MS",
+      "fontSize": 9,
+      "color": "#556070"
+    },
+    "largeTitle": {
+      "fontFace": "Trebuchet MS",
+      "fontSize": 14,
+      "color": "#0B2545"
+    },
+    "smallLabel": {
+      "fontFace": "Trebuchet MS",
+      "fontSize": 8,
+      "color": "#556070"
+    },
+    "largeLabel": {
+      "fontFace": "Trebuchet MS",
+      "fontSize": 11,
+      "color": "#1E293B"
+    }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#EEF2F7"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#EEF2F7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#0B2545"
+              }
+            },
+            "radius": 10,
+            "width": 4
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#0B2545"
+              }
+            },
+            "fontSize": 14,
+            "bold": true,
+            "fontFamily": "Trebuchet MS"
+          }
+        ],
+        "subTitle": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#556070"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Trebuchet MS"
+          }
+        ]
+      }
+    },
+    "textbox": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "shape": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "basicShape": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "pageNavigator": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "actionButton": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "image": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#0B2545"
+              }
+            },
+            "radius": 10,
+            "width": 5
+          }
+        ]
+      }
+    },
+    "advancedSlicerVisual": {
+      "*": {
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#0B2545"
+              }
+            },
+            "radius": 10,
+            "width": 5
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#0B2545"
+              }
+            },
+            "radius": 10,
+            "width": 5
+          }
+        ]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#0B2545"
+              }
+            },
+            "radius": 10,
+            "width": 5
+          }
+        ]
+      }
+    },
+    "multiRowCard": {
+      "*": {
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#0B2545"
+              }
+            },
+            "radius": 10,
+            "width": 5
+          }
+        ]
+      }
+    }
+  }
+}
